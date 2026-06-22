@@ -30,19 +30,19 @@ Passionate about boxing and technology. Building digital solutions that connect 
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="mailto:youremail@example.com">
+<a href="mailto:goldenbboymoyo@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINK">
+<a href="https://www.linkedin.com/in/bright-moyo-8728b83ab/">
 <img src="https://img.shields.io/badge/LinkedIn-black?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://twitter.com/YOUR_USERNAME">
+<a href="https://twitter.com/goldenboymoyo">
 <img src="https://img.shields.io/badge/Twitter-red?style=for-the-badge&logo=x"/>
 </a>
 
-<a href="https://instagram.com/YOUR_USERNAME">
+<a href="https://instagram.com/goldenboymoyo">
 <img src="https://img.shields.io/badge/Instagram-black?style=for-the-badge&logo=instagram"/>
 </a>
 </p>
