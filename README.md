@@ -59,27 +59,32 @@ Passionate about boxing and technology. Building digital solutions that connect 
 
 ---
 
-# 📊 GitHub Stats
+<!--stats-->
+<h2 style="margin: 2.5em 0;">⚡ Stats ⚡</h2>
 
-<p align="center">
+<div align=center style="display: flex; flex-wrap:wrap; align-items: center; justify-content: center; gap: 0.8em;">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&bg_color=000000&title_color=ff0000&icon_color=ff0000&text_color=ffffff"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=highcontrast&ring=ff0000&fire=ff0000&currStreakLabel=ff0000"/>
+<!-- GitHub stats -->
 
-</p>
+  <img width=390 src="https://github-readme-stats-salesp07.vercel.app/api?username=specialbrocoli&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" align="center"/>
 
----
+<!-- GitHub streaks -->
+
+  <img width=390 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=goldenboymoy-gif&count_private=true&theme=react&border_radius=10" alt="streak stats" align="center"/>
+</div>
 
 # 🔥 Top Languages
+ <!-- Most used languages -->
 
-<p align="center">
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&bg_color=000000&title_color=ff0000&text_color=ffffff"/>
+  <div align='center' style='margin-top: 1em;'><img width=325 align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=goldenboymoyo-gif&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weiGitHubt=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" /></div>
 
-</p>
 
----
+<!-- Typewritter-2 -->
+<h3 align="center">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+for+visiting!+✌️;+Shoot+me+a+message+on+Linkedin!;I'm+always+down+to+collab+:)">
+</h3>
 
 # 🏆 GitHub Trophies
 
