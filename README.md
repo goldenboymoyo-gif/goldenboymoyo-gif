@@ -86,13 +86,6 @@ Passionate about boxing and technology. Building digital solutions that connect 
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+for+visiting!+✌️;+Shoot+me+a+message+on+Linkedin!;I'm+always+down+to+collab+:)">
 </h3>
 
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=radical&no-frame=true&column=4&margin-w=15&margin-h=15"/>
-
-</p>
 
 ---
 
@@ -109,7 +102,7 @@ Africa's premier boxing ecosystem connecting fighters, fans, coaches and promote
 
 ⭐ Repository:
 ```
-https://github.com/YOUR_USERNAME/boxarena
+https://github.com/goldenboymoyo-gif/BoxArena
 ```
 
 ---
@@ -146,18 +139,12 @@ A boxing event management platform.
 </p>
 
 ---
+<!-- Typewritter-2 -->
+<h3 align="center">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+for+visiting!+✌️;+Shoot+me+a+message+on+Linkedin!;I'm+always+down+to+collab+:)">
+</h3>
 
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=000000&color=ffffff&line=ff0000&point=ffffff&area=true&hide_border=true"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
+<!-- contribution graph snake animation -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/specialbrocoli/specialbrocoli/output/github-snake-dark.svg" />
 
@@ -165,11 +152,6 @@ A boxing event management platform.
 
   <img alt="github-snake" src="https://raw.githubusercontent.com/specialbrocoli/specialbrocoli/output/github-snake.svg" />
 </picture>
-
-
-
-
-
 # 💬 Quote
 
 <p align="center">
